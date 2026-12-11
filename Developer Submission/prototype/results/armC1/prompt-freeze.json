@@ -1,0 +1,18 @@
+{
+  "arm": "C1",
+  "description": "Threat-model-only selection, the originally proposed method. The model sees the architecture description and nothing about the scanner.",
+  "frozen_before_any_run": false,
+  "provenance_note": "C1 ran first, so unlike C2 and E there was no prior arm to freeze it against and no risk of tuning it to an earlier result. This manifest is a provenance record, not a pre-registration. Every hash here is anchored to an immutable pre-run artifact anyway: armC2/prompt-freeze.json was frozen before the C2 run and records C1's application spec, the system prompt, the schema, the catalogue and the equivalence map at exactly these values. So the artifacts C1 used are pinned, even though this file was written afterward.",
+  "prompt_sha256": {
+    "application_spec_c1": "7c571c74f71311de99e6732907e67c56adb8ebb2712d8beb2d568646e2fcd307",
+    "system_prompt": "f148a5e6f1178118f81776a3cbdfc87a99b0dd7f3e3e3528d08914f4cb310ca7",
+    "schema": "b6e0bda1328c6466e37b3551b52a661fe42ac96ee90563aea5213171b26bc9a7",
+    "catalog": "f8825335ccaa3f76b0131e58d3467205e2807350b0138b3f2b030008c7d78e6a",
+    "cwe_equivalence": "545fc6183ea813e1b283ee794d505442b0f7fa0b365f958fe9da0dcda9e83e34"
+  },
+  "integrity": [
+    "The application spec is the C1 architecture description, no coverage table and no category list.",
+    "System prompt, schema, catalogue and equivalence map are the same files C2 and E used.",
+    "Every hash equals the value armC2/prompt-freeze.json pinned before the C2 run."
+  ]
+}

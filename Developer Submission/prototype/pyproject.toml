@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spec2scanner"
+version = "0.2.0"
+description = "Prototype compiler from STRIDE threat models to scanner configurations."
+requires-python = ">=3.11"
+dependencies = ["jsonschema>=4.23,<5"]
+
+# The range above keeps the package installable. requirements-lock.txt carries the
+# exact versions the published numbers were produced under. Install that, not this,
+# when the point is to reproduce a result.
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+spec2scanner = "spec2scanner.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint.per-file-ignores]
+# Tests and tools bootstrap sys.path before importing the package, so their imports
+# cannot sit at the top of the file. That is the point of the bootstrap, not an
+# oversight, and E402 has nothing useful to say about it.
+"tests/*" = ["E402"]
+"tools/*" = ["E402"]
+
+[tool.mypy]
+python_version = "3.11"
+files = ["src/spec2scanner"]
+ignore_missing_imports = true

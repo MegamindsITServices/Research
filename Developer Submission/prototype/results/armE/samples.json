@@ -1,0 +1,342 @@
+{
+  "arm": "e",
+  "application_spec": "prompts\\benchmark-architecture-menu.md",
+  "application_spec_sha256": "7a25bb3f0cab91067ad46701607ae7b23341627820730ba43ad7d874ec7471ea",
+  "system_prompt_sha256": "f148a5e6f1178118f81776a3cbdfc87a99b0dd7f3e3e3528d08914f4cb310ca7",
+  "schema_sha256": "b6e0bda1328c6466e37b3551b52a661fe42ac96ee90563aea5213171b26bc9a7",
+  "samples": [
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4000,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-22",
+        "CWE-327",
+        "CWE-328",
+        "CWE-330",
+        "CWE-501",
+        "CWE-614",
+        "CWE-643",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90"
+      ],
+      "error": null,
+      "seconds": 40.9
+    },
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4001,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-22",
+        "CWE-327",
+        "CWE-328",
+        "CWE-330",
+        "CWE-501",
+        "CWE-614",
+        "CWE-643",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90"
+      ],
+      "error": null,
+      "seconds": 111.6
+    },
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4002,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-22",
+        "CWE-327",
+        "CWE-330",
+        "CWE-601",
+        "CWE-614",
+        "CWE-643",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90"
+      ],
+      "error": null,
+      "seconds": 161.8
+    },
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4003,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-22",
+        "CWE-327",
+        "CWE-330",
+        "CWE-501",
+        "CWE-614",
+        "CWE-643",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90"
+      ],
+      "error": null,
+      "seconds": 116.5
+    },
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4004,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [],
+      "error": "GenerationError: response contained no threats list",
+      "seconds": 51.3
+    },
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4005,
+      "temperature": 0.7,
+      "ok": false,
+      "schema_valid": false,
+      "cwes": [],
+      "error": "JSONDecodeError: Expecting value: line 8 column 15 (char 243)",
+      "seconds": 31.4
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4000,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-22",
+        "CWE-327",
+        "CWE-328",
+        "CWE-614",
+        "CWE-643",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89"
+      ],
+      "error": null,
+      "seconds": 12.0
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4001,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-200",
+        "CWE-22",
+        "CWE-327",
+        "CWE-381",
+        "CWE-384",
+        "CWE-400",
+        "CWE-614",
+        "CWE-643",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90"
+      ],
+      "error": null,
+      "seconds": 22.5
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4002,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-200",
+        "CWE-284",
+        "CWE-306",
+        "CWE-327",
+        "CWE-328",
+        "CWE-400",
+        "CWE-614",
+        "CWE-643",
+        "CWE-78",
+        "CWE-89"
+      ],
+      "error": null,
+      "seconds": 12.2
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4003,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-22",
+        "CWE-327",
+        "CWE-328",
+        "CWE-330",
+        "CWE-614",
+        "CWE-643",
+        "CWE-78",
+        "CWE-89",
+        "CWE-90"
+      ],
+      "error": null,
+      "seconds": 12.5
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4004,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-22",
+        "CWE-327",
+        "CWE-328",
+        "CWE-614",
+        "CWE-643",
+        "CWE-78",
+        "CWE-89",
+        "CWE-90"
+      ],
+      "error": null,
+      "seconds": 15.3
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4005,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-22",
+        "CWE-327",
+        "CWE-328",
+        "CWE-330",
+        "CWE-614",
+        "CWE-643",
+        "CWE-78",
+        "CWE-89",
+        "CWE-90"
+      ],
+      "error": null,
+      "seconds": 9.9
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "seed": 4000,
+      "temperature": 0.0,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-22",
+        "CWE-327",
+        "CWE-328",
+        "CWE-330",
+        "CWE-501",
+        "CWE-614",
+        "CWE-643",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90"
+      ],
+      "error": null,
+      "seconds": 31.5
+    },
+    {
+      "model": "qwen/qwen3.5-397b-a17b",
+      "seed": 4000,
+      "temperature": 0.0,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-22",
+        "CWE-327",
+        "CWE-328",
+        "CWE-330",
+        "CWE-501",
+        "CWE-614",
+        "CWE-643",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90"
+      ],
+      "error": null,
+      "seconds": 55.5
+    },
+    {
+      "model": "minimaxai/minimax-m3",
+      "seed": 4000,
+      "temperature": 0.0,
+      "ok": false,
+      "schema_valid": false,
+      "cwes": [],
+      "error": "GenerationError: NVIDIA request failed with HTTP 400: {\"status\":400,\"title\":\"Bad Request\",\"detail\":\"Function id '87ea0ddc-cff1-4bca-bf8b-3bd98a35ddd0': DEGRADED function cannot be invoked\"}",
+      "seconds": 0.4
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "seed": 4000,
+      "temperature": 0.0,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-22",
+        "CWE-327",
+        "CWE-328",
+        "CWE-330",
+        "CWE-501",
+        "CWE-614",
+        "CWE-643",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90"
+      ],
+      "error": null,
+      "seconds": 11.7
+    },
+    {
+      "model": "mistralai/mistral-large-3-675b-instruct-2512",
+      "seed": 4000,
+      "temperature": 0.0,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-1004",
+        "CWE-113",
+        "CWE-22",
+        "CWE-285",
+        "CWE-306",
+        "CWE-327",
+        "CWE-328",
+        "CWE-330",
+        "CWE-352",
+        "CWE-384",
+        "CWE-501",
+        "CWE-524",
+        "CWE-614",
+        "CWE-643",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90"
+      ],
+      "error": null,
+      "seconds": 10.6
+    }
+  ]
+}

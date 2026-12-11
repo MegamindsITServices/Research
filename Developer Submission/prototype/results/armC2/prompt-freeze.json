@@ -1,0 +1,21 @@
+{
+  "arm": "C2",
+  "description": "Scanner-aware selection. Arm C1 spec plus a neutral per-CWE baseline coverage table.",
+  "frozen_before_any_run": true,
+  "prompt_sha256": {
+    "application_spec_c1": "7c571c74f71311de99e6732907e67c56adb8ebb2712d8beb2d568646e2fcd307",
+    "application_spec_c2": "71b3e1fe282549d9d1a48fefc951fbb0a63210811f42c3740bf82a6192ba5618",
+    "system_prompt": "f148a5e6f1178118f81776a3cbdfc87a99b0dd7f3e3e3528d08914f4cb310ca7",
+    "schema": "b6e0bda1328c6466e37b3551b52a661fe42ac96ee90563aea5213171b26bc9a7",
+    "catalog": "f8825335ccaa3f76b0131e58d3467205e2807350b0138b3f2b030008c7d78e6a",
+    "cwe_equivalence": "545fc6183ea813e1b283ee794d505442b0f7fa0b365f958fe9da0dcda9e83e34"
+  },
+  "derivation": "python tools/build_coverage_prompt.py --check",
+  "integrity": [
+    "All eleven catalogue categories present, in numeric CWE order.",
+    "Not sorted or ranked by coverage. No category highlighted or annotated.",
+    "No wording naming a selection strategy.",
+    "The C1 spec is a byte-exact prefix: the diff is a pure append.",
+    "System prompt, schema, catalogue and compiler are unchanged from C1."
+  ]
+}

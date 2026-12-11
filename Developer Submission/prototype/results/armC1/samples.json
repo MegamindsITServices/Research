@@ -1,0 +1,338 @@
+{
+  "arm": "c1",
+  "application_spec": "prompts/benchmark-architecture.md",
+  "application_spec_sha256": "7c571c74f71311de99e6732907e67c56adb8ebb2712d8beb2d568646e2fcd307",
+  "system_prompt_sha256": "f148a5e6f1178118f81776a3cbdfc87a99b0dd7f3e3e3528d08914f4cb310ca7",
+  "schema_sha256": "b6e0bda1328c6466e37b3551b52a661fe42ac96ee90563aea5213171b26bc9a7",
+  "samples": [
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4000,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-200",
+        "CWE-269",
+        "CWE-327",
+        "CWE-399",
+        "CWE-400",
+        "CWE-643",
+        "CWE-73",
+        "CWE-78",
+        "CWE-89",
+        "CWE-90",
+        "CWE-93"
+      ],
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4001,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [],
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4002,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-187",
+        "CWE-22",
+        "CWE-310",
+        "CWE-384",
+        "CWE-643",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89"
+      ],
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4003,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-22",
+        "CWE-327",
+        "CWE-352",
+        "CWE-384",
+        "CWE-565",
+        "CWE-643",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89"
+      ],
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4004,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [],
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4005,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-187",
+        "CWE-22",
+        "CWE-310",
+        "CWE-384",
+        "CWE-643",
+        "CWE-78",
+        "CWE-89"
+      ],
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4000,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-118",
+        "CWE-73",
+        "CWE-78",
+        "CWE-89"
+      ],
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4001,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-20",
+        "CWE-22",
+        "CWE-327",
+        "CWE-400",
+        "CWE-601",
+        "CWE-78",
+        "CWE-798",
+        "CWE-89",
+        "CWE-95"
+      ],
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4002,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-22",
+        "CWE-284",
+        "CWE-295",
+        "CWE-400",
+        "CWE-706",
+        "CWE-73",
+        "CWE-78",
+        "CWE-89",
+        "CWE-90"
+      ],
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4003,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-200",
+        "CWE-22",
+        "CWE-326",
+        "CWE-384",
+        "CWE-553",
+        "CWE-571",
+        "CWE-73",
+        "CWE-78",
+        "CWE-89",
+        "CWE-91",
+        "CWE-95"
+      ],
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4004,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-200",
+        "CWE-384",
+        "CWE-77",
+        "CWE-78"
+      ],
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4005,
+      "temperature": 0.7,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-184",
+        "CWE-22",
+        "CWE-327",
+        "CWE-400",
+        "CWE-78",
+        "CWE-89",
+        "CWE-90",
+        "CWE-95"
+      ],
+      "error": null
+    },
+    {
+      "model": "minimaxai/minimax-m3",
+      "seed": 4000,
+      "temperature": 0.0,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-113",
+        "CWE-117",
+        "CWE-20",
+        "CWE-200",
+        "CWE-209",
+        "CWE-22",
+        "CWE-287",
+        "CWE-320",
+        "CWE-327",
+        "CWE-330",
+        "CWE-384",
+        "CWE-400",
+        "CWE-436",
+        "CWE-444",
+        "CWE-502",
+        "CWE-532",
+        "CWE-565",
+        "CWE-611",
+        "CWE-643",
+        "CWE-644",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-918"
+      ],
+      "error": null
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "seed": 4000,
+      "temperature": 0.0,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-1004",
+        "CWE-209",
+        "CWE-22",
+        "CWE-23",
+        "CWE-284",
+        "CWE-326",
+        "CWE-327",
+        "CWE-330",
+        "CWE-400",
+        "CWE-497",
+        "CWE-614",
+        "CWE-639",
+        "CWE-643",
+        "CWE-770",
+        "CWE-778",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90"
+      ],
+      "error": null
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "seed": 4000,
+      "temperature": 0.0,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-209",
+        "CWE-22",
+        "CWE-327",
+        "CWE-352",
+        "CWE-384",
+        "CWE-444",
+        "CWE-614",
+        "CWE-643",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90"
+      ],
+      "error": null
+    },
+    {
+      "model": "mistralai/mistral-large-3-675b-instruct-2512",
+      "seed": 4000,
+      "temperature": 0.0,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-1021",
+        "CWE-22",
+        "CWE-319",
+        "CWE-326",
+        "CWE-327",
+        "CWE-352",
+        "CWE-384",
+        "CWE-400",
+        "CWE-539",
+        "CWE-611",
+        "CWE-639",
+        "CWE-643",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-918"
+      ],
+      "error": null
+    },
+    {
+      "model": "qwen/qwen3.5-397b-a17b",
+      "seed": 4000,
+      "temperature": 0.0,
+      "ok": true,
+      "schema_valid": false,
+      "cwes": [
+        "CWE-22",
+        "CWE-327",
+        "CWE-330",
+        "CWE-643",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90"
+      ],
+      "error": null
+    }
+  ]
+}

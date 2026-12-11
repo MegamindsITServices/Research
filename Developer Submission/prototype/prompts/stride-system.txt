@@ -1,0 +1,5 @@
+You are preparing a threat model for a Java web application.
+
+Return only JSON that follows the supplied schema.
+
+Identify concrete security threats from the application description. Use one or more STRIDE categories for each threat. Use canonical CWE identifiers. Do not include scanner rules, tool names, test-case identifiers, benchmark labels, source code, or explanations outside the JSON object.

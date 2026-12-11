@@ -1,0 +1,163 @@
+{
+  "z-ai/glm-5.2": {
+    "ok": false,
+    "error": "GenerationError: NVIDIA request timed out: The read operation timed out"
+  },
+  "moonshotai/kimi-k2.6": {
+    "ok": false,
+    "error": "GenerationError: NVIDIA request failed with HTTP 404: {\"status\":404,\"title\":\""
+  },
+  "minimaxai/minimax-m3": {
+    "ok": true,
+    "secs": 180.1,
+    "schema_valid": false,
+    "cwes": [
+      "CWE-113",
+      "CWE-117",
+      "CWE-20",
+      "CWE-200",
+      "CWE-209",
+      "CWE-22",
+      "CWE-287",
+      "CWE-320",
+      "CWE-327",
+      "CWE-330",
+      "CWE-384",
+      "CWE-400",
+      "CWE-436",
+      "CWE-444",
+      "CWE-502",
+      "CWE-532",
+      "CWE-565",
+      "CWE-611",
+      "CWE-643",
+      "CWE-644",
+      "CWE-78",
+      "CWE-79",
+      "CWE-89",
+      "CWE-90",
+      "CWE-918"
+    ],
+    "in_catalogue": [
+      "CWE-22",
+      "CWE-327",
+      "CWE-330",
+      "CWE-643",
+      "CWE-78",
+      "CWE-79",
+      "CWE-89",
+      "CWE-90"
+    ],
+    "has501": false
+  },
+  "nvidia/nemotron-3-ultra-550b-a55b": {
+    "ok": true,
+    "secs": 23.7,
+    "schema_valid": false,
+    "cwes": [
+      "CWE-1004",
+      "CWE-209",
+      "CWE-22",
+      "CWE-23",
+      "CWE-284",
+      "CWE-326",
+      "CWE-327",
+      "CWE-330",
+      "CWE-400",
+      "CWE-497",
+      "CWE-614",
+      "CWE-639",
+      "CWE-643",
+      "CWE-770",
+      "CWE-778",
+      "CWE-78",
+      "CWE-79",
+      "CWE-89",
+      "CWE-90"
+    ],
+    "in_catalogue": [
+      "CWE-22",
+      "CWE-327",
+      "CWE-330",
+      "CWE-614",
+      "CWE-643",
+      "CWE-78",
+      "CWE-79",
+      "CWE-89",
+      "CWE-90"
+    ],
+    "has501": false
+  },
+  "openai/gpt-oss-120b": {
+    "ok": true,
+    "secs": 10.9,
+    "schema_valid": false,
+    "cwes": [
+      "CWE-209",
+      "CWE-22",
+      "CWE-327",
+      "CWE-352",
+      "CWE-384",
+      "CWE-444",
+      "CWE-614",
+      "CWE-643",
+      "CWE-78",
+      "CWE-79",
+      "CWE-89",
+      "CWE-90"
+    ],
+    "in_catalogue": [
+      "CWE-22",
+      "CWE-327",
+      "CWE-614",
+      "CWE-643",
+      "CWE-78",
+      "CWE-79",
+      "CWE-89",
+      "CWE-90"
+    ],
+    "has501": false
+  },
+  "mistralai/mistral-large-3-675b-instruct-2512": {
+    "ok": true,
+    "secs": 8.1,
+    "schema_valid": false,
+    "cwes": [
+      "CWE-1021",
+      "CWE-22",
+      "CWE-319",
+      "CWE-326",
+      "CWE-327",
+      "CWE-352",
+      "CWE-384",
+      "CWE-400",
+      "CWE-539",
+      "CWE-611",
+      "CWE-639",
+      "CWE-643",
+      "CWE-78",
+      "CWE-79",
+      "CWE-89",
+      "CWE-90",
+      "CWE-918"
+    ],
+    "in_catalogue": [
+      "CWE-22",
+      "CWE-327",
+      "CWE-643",
+      "CWE-78",
+      "CWE-79",
+      "CWE-89",
+      "CWE-90"
+    ],
+    "has501": false
+  },
+  "deepseek-ai/deepseek-v4-flash": {
+    "ok": false,
+    "error": "GenerationError: NVIDIA request failed with HTTP 503: {\"error\":{\"message\":\"Re"
+  },
+  "qwen/qwen3.5-122b-a10b": {
+    "ok": false,
+    "error": "KeyError: 'content'"
+  }
+}

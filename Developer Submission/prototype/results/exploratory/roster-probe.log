@@ -1,0 +1,4 @@
+model                                             time valid  k 501  selection
+-------------------------------------------------------------------------------------------------------------------
+deepseek-ai/deepseek-v4-pro                       FAIL GenerationError: NVIDIA request timed out: The read operation 
+qwen/qwen3.5-397b-a17b                          144.0s     N  8 no   ['CWE-22', 'CWE-327', 'CWE-330', 'CWE-643', 'CWE-78', 'CWE-79', 'CWE-89', 'CWE-90']

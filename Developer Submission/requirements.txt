@@ -1,0 +1,2 @@
+# The pinned versions live in one place. This defers to them.
+-r prototype/requirements-lock.txt

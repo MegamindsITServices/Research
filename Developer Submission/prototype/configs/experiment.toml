@@ -1,0 +1,110 @@
+[dataset]
+name = "OWASP Benchmark for Java v1.2"
+repository = "https://github.com/OWASP-Benchmark/BenchmarkJava.git"
+commit = "0352dbb5a4f1e9c29edb2d648bd869bd9f431dcd"
+checkout_dir = "data/raw/owasp-benchmark-java"
+expected_results = "expectedresults-1.2.csv"
+
+[model]
+base_url = "https://integrate.api.nvidia.com/v1"
+# meta/llama-3.3-70b-instruct accepts the request and never returns a response,
+# on every key tried. Auth and validation errors come back in about a second, so
+# the failure is in the hosted inference path and not the request. Treat that
+# model as unavailable.
+# meta/llama-3.1-70b-instruct responds under the api_key_70b credential but not
+# under NVIDIA_API_KEY, so the key is pinned here alongside the model.
+name = "meta/llama-3.1-70b-instruct"
+api_key_name = "api_key_70b"
+temperature = 0.0
+top_p = 1.0
+max_tokens = 4096
+timeout_seconds = 180
+
+[scanner]
+image = "semgrep/semgrep:1.168.0"
+repeats = 3
+
+[baseline]
+repository = "https://github.com/semgrep/semgrep-rules.git"
+commit = "d04ae90ca63c7719a4a679485b2adce9b34599b5"
+checkout_dir = "data/raw/semgrep-rules"
+paths = ["java/lang/security", "java/servlets/security"]
+
+[paths]
+schema = "schemas/threat-model.schema.json"
+system_prompt = "prompts/stride-system.txt"
+application_spec = "prompts/benchmark-architecture.md"
+results_dir = "results"
+
+# The arms differ in one thing only: what the user message carries. The system
+# prompt, the schema, the rule catalogue and the compiler are identical across
+# both, so a difference in selection cannot be attributed to anything else.
+#
+# c1 is the originally proposed method and the negative result. It stays
+# runnable. c2 diagnoses it and does not replace it. e is the menu control that
+# separates the two things c2 changed at once, and it replaces neither of them.
+#
+# The ladder: c1 names no categories, e names them with no numbers, c2 names them
+# with the scanner's coverage beside them. Each step adds exactly one thing.
+[arms.c1]
+application_spec = "prompts/benchmark-architecture.md"
+
+[arms.e]
+application_spec = "prompts/benchmark-architecture-menu.md"
+
+[arms.c2]
+application_spec = "prompts/benchmark-architecture-coverage.md"
+
+# The sampling roster, matching the C1 run so the arms compare like for like:
+# the two Llama models at temperature 0.7 over six fixed seeds, the frontier set
+# once each at temperature 0.
+#
+# The credential is pinned per model. Different keys reach different models on
+# this endpoint, so the key is part of the experiment contract rather than
+# something guessed at run time.
+#
+# Deliberately absent, because they accept a request and never return one:
+# meta/llama-3.3-70b-instruct, z-ai/glm-5.2, deepseek-ai/deepseek-v4-pro.
+# moonshotai/kimi-k2.6 returns 404 and deepseek-v4-flash returns 503.
+[[roster]]
+model = "meta/llama-3.1-70b-instruct"
+api_key_name = "api_key_70b"
+temperature = 0.7
+seeds = [4000, 4001, 4002, 4003, 4004, 4005]
+primary = true
+
+[[roster]]
+model = "meta/llama-3.1-8b-instruct"
+api_key_name = "NVIDIA_API_KEY"
+temperature = 0.7
+seeds = [4000, 4001, 4002, 4003, 4004, 4005]
+
+[[roster]]
+model = "nvidia/nemotron-3-ultra-550b-a55b"
+api_key_name = "NVIDIA_API_KEY"
+temperature = 0.0
+seeds = [4000]
+
+[[roster]]
+model = "qwen/qwen3.5-397b-a17b"
+api_key_name = "NVIDIA_API_KEY"
+temperature = 0.0
+seeds = [4000]
+
+[[roster]]
+model = "minimaxai/minimax-m3"
+api_key_name = "NVIDIA_API_KEY"
+temperature = 0.0
+seeds = [4000]
+
+[[roster]]
+model = "openai/gpt-oss-120b"
+api_key_name = "NVIDIA_API_KEY"
+temperature = 0.0
+seeds = [4000]
+
+[[roster]]
+model = "mistralai/mistral-large-3-675b-instruct-2512"
+api_key_name = "NVIDIA_API_KEY"
+temperature = 0.0
+seeds = [4000]

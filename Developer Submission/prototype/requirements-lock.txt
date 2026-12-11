@@ -1,0 +1,38 @@
+# Exact versions used to produce the published numbers.
+#
+# pyproject.toml declares a permissive range (jsonschema>=4.23,<5) so the package
+# stays installable. This file is the other half of that: the exact set the results
+# were produced under, so "run this and get our numbers" does not depend on what
+# PyPI happens to resolve to later.
+#
+# Reproduction:
+#     python -m pip install -r requirements-lock.txt
+#     python -m pytest tests -q
+#     python tools/verify_claims.py
+#
+# Runtime, and everything the compiler and scorer need.
+jsonschema==4.25.1
+jsonschema-specifications==2025.9.1
+referencing==0.37.0
+attrs==25.4.0
+rpds-py==0.27.1
+
+# Test and check tooling.
+pytest==8.3.2
+pytest-cov==7.0.0
+coverage==7.11.0
+ruff==0.15.10
+mypy==1.19.1
+
+# Figures only. The delivered folder ships the figures pre-rendered, so these are
+# needed just to regenerate them with tools/make_figures.py, not to run the tests
+# or the claim checks.
+matplotlib==3.9.2
+pillow==10.4.0
+
+# Not pinned here, on purpose:
+#   Semgrep runs from a pinned Docker image, not from pip. The tag is in
+#   configs/experiment.toml and that is the thing to change if the scanner moves.
+#   Python itself is 3.12 locally and 3.11 is the declared floor; the CI matrix
+#   runs both, because a result that only reproduces on one patch release of one
+#   interpreter is not reproducible.

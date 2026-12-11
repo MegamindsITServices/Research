@@ -1,0 +1,100 @@
+{
+  "scanner_image": "semgrep/semgrep:1.168.0",
+  "target": "data\\raw\\owasp-benchmark-java\\src\\main\\java",
+  "repeats": 3,
+  "note": "Median of the repeats. Arms B, E and C2 compile to the same eleven rules, so they share one measurement. Detection metrics come from subset reconstruction; only runtime needs a real scan.",
+  "configurations": {
+    "baseline": {
+      "arms": [
+        "A. Baseline"
+      ],
+      "cwes": [],
+      "runs": [
+        265.2965841,
+        271.3815016000001,
+        268.9646240000002
+      ],
+      "median_seconds": 269.0,
+      "mean_seconds": 268.5,
+      "min_seconds": 265.3,
+      "max_seconds": 271.4,
+      "overhead_seconds": 0.0,
+      "overhead_percent": 0.0
+    },
+    "c1": {
+      "arms": [
+        "C1. Threat-model-only"
+      ],
+      "cwes": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-643"
+      ],
+      "runs": [
+        321.7037035999997,
+        400.4733676000001,
+        372.80529430000024
+      ],
+      "median_seconds": 372.8,
+      "mean_seconds": 365.0,
+      "min_seconds": 321.7,
+      "max_seconds": 400.5,
+      "overhead_seconds": 103.8,
+      "overhead_percent": 38.6
+    },
+    "all11": {
+      "arms": [
+        "B. Exhaustive",
+        "E. Menu control",
+        "C2. Scanner-aware"
+      ],
+      "cwes": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-328",
+        "CWE-330",
+        "CWE-501",
+        "CWE-614",
+        "CWE-643"
+      ],
+      "runs": [
+        362.67879600000015,
+        384.53890209999963,
+        334.25690900000063
+      ],
+      "median_seconds": 362.7,
+      "mean_seconds": 360.5,
+      "min_seconds": 334.3,
+      "max_seconds": 384.5,
+      "overhead_seconds": 93.7,
+      "overhead_percent": 34.8
+    },
+    "optimal": {
+      "arms": [
+        "Optimal: CWE-501 alone"
+      ],
+      "cwes": [
+        "CWE-501"
+      ],
+      "runs": [
+        291.6431327999999,
+        303.9647938999997,
+        337.0258342999996
+      ],
+      "median_seconds": 304.0,
+      "mean_seconds": 310.9,
+      "min_seconds": 291.6,
+      "max_seconds": 337.0,
+      "overhead_seconds": 35.0,
+      "overhead_percent": 13.0
+    }
+  }
+}

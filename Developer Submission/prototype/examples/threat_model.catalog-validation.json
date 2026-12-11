@@ -1,0 +1,18 @@
+{
+  "application": {
+    "name": "Catalog Coverage Fixture",
+    "domain": "validation",
+    "base_url": "http://localhost:8080"
+  },
+  "threats": [
+    {
+      "id": "T001",
+      "title": "OWASP Java catalog coverage",
+      "stride": ["Tampering", "Information Disclosure", "Elevation of Privilege"],
+      "asset": "Java servlet request processing",
+      "entry_point": "HTTP servlet inputs and security-sensitive Java APIs",
+      "description": "This fixture selects every supported catalog category for rule validation only.",
+      "cwe": ["CWE-22", "CWE-78", "CWE-79", "CWE-89", "CWE-90", "CWE-327", "CWE-328", "CWE-330", "CWE-501", "CWE-614", "CWE-643"]
+    }
+  ]
+}

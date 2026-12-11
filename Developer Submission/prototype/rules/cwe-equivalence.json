@@ -1,0 +1,15 @@
+{
+  "version": "1",
+  "purpose": "Align scanner CWE labels with OWASP Benchmark CWE labels during scoring.",
+  "rationale": "CWE is a taxonomy, not an identifier. Scanners and benchmarks routinely label the same weakness with neighbouring classes. Matching labels character-for-character therefore counts real detections as misses. This map is deliberately an explicit, reviewable artifact rather than a silent normalisation inside the scorer, because deciding which classes count as the same weakness changes the results and has to be defensible.",
+  "policy": "Merge only where the scanner is detecting the same underlying weakness the benchmark is testing for. Do not merge classes that merely co-occur in the same file, because that credits a scanner for finding something other than the labelled vulnerability.",
+  "aliases": {
+    "CWE-326": {
+      "canonical": "CWE-327",
+      "reason": "Inadequate Encryption Strength and Use of a Broken or Risky Cryptographic Algorithm. OWASP Benchmark files both under its crypto category. Semgrep's des-is-deprecated and desede-is-deprecated report CWE-326 on the 130 tests the benchmark labels CWE-327, and they are detecting exactly the weak cipher the test plants. Same weakness, different class number."
+    }
+  },
+  "rejected": {
+    "CWE-501 -> CWE-79": "Rejected. Semgrep's XSS rule fires on 4 tests the benchmark labels CWE-501 (Trust Boundary Violation). Cross-site scripting and trust boundary violation are different weaknesses. The rule is reporting a sink it happens to see in the same file, not the trust boundary defect under test. Merging would credit the scanner for detecting something it did not detect. These 4 stay scored as misses."
+  }
+}

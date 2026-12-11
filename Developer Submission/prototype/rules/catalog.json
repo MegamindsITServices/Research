@@ -1,0 +1,136 @@
+{
+  "version": "2",
+  "source_profiles": {
+    "java-servlet-input": [
+      {
+        "pattern-either": [
+          {"pattern": "$REQUEST.getParameter(...)"},
+          {"pattern": "$REQUEST.getParameterValues(...)"},
+          {"pattern": "$REQUEST.getParameterNames()"},
+          {"pattern": "$REQUEST.getHeader(...)"},
+          {"pattern": "$REQUEST.getHeaders(...)"},
+          {"pattern": "$REQUEST.getQueryString()"},
+          {"pattern": "$REQUEST.getCookies()"},
+          {"pattern": "$COOKIE.getValue()"}
+        ]
+      }
+    ]
+  },
+  "rules": [
+    {
+      "cwe": "CWE-22",
+      "id": "java-path-from-request",
+      "languages": ["java"],
+      "mode": "taint",
+      "source_profile": "java-servlet-input",
+      "pattern-sinks": [
+        {"patterns": [{"pattern": "new File($PATH)"}, {"focus-metavariable": "$PATH"}]},
+        {"patterns": [{"pattern": "new File($PARENT, $CHILD)"}, {"focus-metavariable": "$CHILD"}]}
+      ],
+      "message": "Threat-informed check: file path construction may expose path traversal."
+    },
+    {
+      "cwe": "CWE-78",
+      "id": "java-runtime-exec",
+      "languages": ["java"],
+      "mode": "taint",
+      "source_profile": "java-servlet-input",
+      "pattern-sinks": [
+        {"patterns": [{"pattern": "Runtime.getRuntime().exec($COMMAND)"}, {"focus-metavariable": "$COMMAND"}]}
+      ],
+      "message": "Threat-informed check: command execution may expose OS command injection."
+    },
+    {
+      "cwe": "CWE-79",
+      "id": "java-servlet-response-write",
+      "languages": ["java"],
+      "mode": "taint",
+      "source_profile": "java-servlet-input",
+      "pattern-sinks": [
+        {"patterns": [{"pattern": "$RESPONSE.getWriter().print($VALUE)"}, {"focus-metavariable": "$VALUE"}]},
+        {"patterns": [{"pattern": "$RESPONSE.getWriter().println($VALUE)"}, {"focus-metavariable": "$VALUE"}]}
+      ],
+      "pattern-sanitizers": [
+        {"pattern": "org.owasp.esapi.ESAPI.encoder().encodeForHTML(...)"},
+        {"pattern": "org.owasp.benchmark.helpers.Utils.encodeForHTML(...)"}
+      ],
+      "message": "Threat-informed check: response output may expose cross-site scripting."
+    },
+    {
+      "cwe": "CWE-89",
+      "id": "java-statement-query",
+      "languages": ["java"],
+      "mode": "taint",
+      "source_profile": "java-servlet-input",
+      "pattern-sinks": [
+        {"patterns": [{"pattern": "$STATEMENT.executeQuery($QUERY)"}, {"focus-metavariable": "$QUERY"}]},
+        {"patterns": [{"pattern": "$STATEMENT.executeUpdate($QUERY)"}, {"focus-metavariable": "$QUERY"}]},
+        {"patterns": [{"pattern": "$STATEMENT.execute($QUERY)"}, {"focus-metavariable": "$QUERY"}]},
+        {"patterns": [{"pattern": "$CONNECTION.prepareStatement($QUERY, ...)"}, {"focus-metavariable": "$QUERY"}]}
+      ],
+      "message": "Threat-informed check: JDBC statement query execution may expose SQL injection."
+    },
+    {
+      "cwe": "CWE-90",
+      "id": "java-ldap-search",
+      "languages": ["java"],
+      "mode": "taint",
+      "source_profile": "java-servlet-input",
+      "pattern-sinks": [
+        {"patterns": [{"pattern": "$DIRECTORY.search($BASE, $FILTER, ...)"}, {"focus-metavariable": "$FILTER"}]}
+      ],
+      "message": "Threat-informed check: LDAP search filter construction may expose LDAP injection."
+    },
+    {
+      "cwe": "CWE-327",
+      "id": "java-weak-cipher",
+      "languages": ["java"],
+      "pattern-regex": "Cipher\\.getInstance\\(\\\"(DES|DESede|RC2|RC4|AES/ECB)\\\"\\)",
+      "message": "Threat-informed check: weak or unsafe cipher mode may expose cryptographic weakness."
+    },
+    {
+      "cwe": "CWE-328",
+      "id": "java-weak-message-digest",
+      "languages": ["java"],
+      "pattern-regex": "MessageDigest\\.getInstance\\(\\\"(MD5|SHA-1)\\\"\\)",
+      "message": "Threat-informed check: weak message digest may expose cryptographic weakness."
+    },
+    {
+      "cwe": "CWE-330",
+      "id": "java-random",
+      "languages": ["java"],
+      "pattern": "new Random()",
+      "message": "Threat-informed check: predictable random generation may expose weak randomness."
+    },
+    {
+      "cwe": "CWE-643",
+      "id": "java-xpath-evaluate",
+      "languages": ["java"],
+      "mode": "taint",
+      "source_profile": "java-servlet-input",
+      "pattern-sinks": [
+        {"patterns": [{"pattern": "$XPATH.evaluate($QUERY, ...)"}, {"focus-metavariable": "$QUERY"}]}
+      ],
+      "message": "Threat-informed check: XPath evaluation may expose XPath injection."
+    },
+    {
+      "cwe": "CWE-501",
+      "id": "java-session-trust-boundary",
+      "languages": ["java"],
+      "mode": "taint",
+      "source_profile": "java-servlet-input",
+      "pattern-sinks": [
+        {"patterns": [{"pattern": "$REQUEST.getSession().setAttribute($KEY, $VALUE)"}, {"focus-metavariable": "$KEY"}]},
+        {"patterns": [{"pattern": "$REQUEST.getSession().putValue($KEY, $VALUE)"}, {"focus-metavariable": "$KEY"}]}
+      ],
+      "message": "Threat-informed check: untrusted input used as a session key may cross a trust boundary."
+    },
+    {
+      "cwe": "CWE-614",
+      "id": "java-cookie-secure-disabled",
+      "languages": ["java"],
+      "pattern": "$COOKIE.setSecure(false)",
+      "message": "Threat-informed check: an explicitly disabled secure cookie flag may expose session data."
+    }
+  ]
+}

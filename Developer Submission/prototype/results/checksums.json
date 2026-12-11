@@ -1,0 +1,42 @@
+{
+  "_hashing": "SHA-256. Text files are hashed with CRLF collapsed to LF so the manifest is the same on Windows and Linux; a git checkout changes line endings and would otherwise change the hash of an identical file. Binaries (.gz, .pdf, .png, .zip) are hashed as-is.",
+  "inputs frozen before the arms ran": {
+    "prompts/stride-system.txt": "f148a5e6f1178118f81776a3cbdfc87a99b0dd7f3e3e3528d08914f4cb310ca7",
+    "prompts/benchmark-architecture.md": "7c571c74f71311de99e6732907e67c56adb8ebb2712d8beb2d568646e2fcd307",
+    "prompts/benchmark-architecture-coverage.md": "71b3e1fe282549d9d1a48fefc951fbb0a63210811f42c3740bf82a6192ba5618",
+    "prompts/benchmark-architecture-menu.md": "7a25bb3f0cab91067ad46701607ae7b23341627820730ba43ad7d874ec7471ea",
+    "schemas/threat-model.schema.json": "b6e0bda1328c6466e37b3551b52a661fe42ac96ee90563aea5213171b26bc9a7",
+    "rules/catalog.json": "f8825335ccaa3f76b0131e58d3467205e2807350b0138b3f2b030008c7d78e6a",
+    "rules/cwe-equivalence.json": "545fc6183ea813e1b283ee794d505442b0f7fa0b365f958fe9da0dcda9e83e34",
+    "configs/experiment.toml": "94671e2c35ff4d6d97ea27582e3c2b483e64c41fb838aa6f61eef3050c5fe444"
+  },
+  "the scan every number reconstructs from": {
+    "results/armB/full-catalogue.json": "60a743f47aea4012f2f68ffb88fa1c708fae4a548bfbc5fd79a034667092ee40"
+  },
+  "captured model samples": {
+    "results/armC1/samples.json": "8f433b69a513a930b8a3784aac32f54ff4a6deb27d83541bc1937315de477341",
+    "results/armC2/samples.json": "371cede50928b8ea5537a47fd22226981032fdedc5849eca6c8b4857afca7be0",
+    "results/armE/samples.json": "228baf9d54134f6259f7b89cd471760d611c1011afcfcc15126508d04755a625"
+  },
+  "provenance freezes": {
+    "results/armC1/prompt-freeze.json": "08b86a5d3e7f17594a24b7c147f85def0b938c410f05a2a4b952c8944c6381e8",
+    "results/armC2/prompt-freeze.json": "251b5437d3acd3ebdc6d0e04c702ebad6e6e782b9a5fed69dc2a297ad7cbbe2c",
+    "results/armE/prompt-freeze.json": "39d5b3c3aba14d56e4b8a1d8abc14cf0cadfd00699965a47ea99b5c337cb9054"
+  },
+  "derived results": {
+    "results/armC1/selection.json": "b06af5c6b5ed5b1a4ef163c486f465f398a16f721835dd70f6e747a68a04838d",
+    "results/armC2/selection.json": "23f72d0aee3e998402ddb9073a3579b48b3f9cc5360b74272de945ddd85fa495",
+    "results/armE/selection.json": "93059792ac0ebecd2d514617c5250e73b8f7625322db51d714668e78e07e3cc1",
+    "results/armB/all-subsets.json": "c8fbab76a768473e166d4a9c17acdcddcc6cc60fe8a01cf14e82c1420344b592",
+    "results/runtime.json": "8b3260e82c1a05bfb2baa83dde5fa785c935b6d9d7a5c0b7ef1259471422d753"
+  },
+  "figures": {
+    "figures/fig1-cost-distribution.png": "e306b24391d9b5b214f9cc89f7ebef370d685d53d4708af6ad5a9b36a94a6f62",
+    "figures/fig2-alert-cost.png": "7abed8072e8690fa51d3c4b849b91550f1e1ce369eaa4f4b25b22851091cf6e9",
+    "figures/fig3-selection-vs-chance.png": "13c70849428b63d58557a8da802eb36007f850083d34e41eeb51eb9b4f472ae5",
+    "figures/fig4-runtime.png": "8dd732256ec84630129a17d61e80af4218db2ff60d6d88aaff2a780ede1e05ff"
+  },
+  "fetched, not in git": {
+    "data/raw/owasp-benchmark-java/expectedresults-1.2.csv": "1809f6a690c6cf7dd6685df6ebe2eef8fe3ca93d19a7ca0ce45987ca4f5d78e1"
+  }
+}

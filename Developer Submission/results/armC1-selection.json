@@ -1,0 +1,390 @@
+{
+  "arm": "c1",
+  "application_spec_sha256": "7c571c74f71311de99e6732907e67c56adb8ebb2712d8beb2d568646e2fcd307",
+  "catalogue": [
+    "CWE-22",
+    "CWE-78",
+    "CWE-79",
+    "CWE-89",
+    "CWE-90",
+    "CWE-327",
+    "CWE-328",
+    "CWE-330",
+    "CWE-501",
+    "CWE-614",
+    "CWE-643"
+  ],
+  "paying_cwes": [
+    "CWE-501"
+  ],
+  "samples": 17,
+  "schema_valid": 0,
+  "responded": 17,
+  "with_selection": 15,
+  "pick_frequency": {
+    "CWE-22": 12,
+    "CWE-78": 15,
+    "CWE-79": 7,
+    "CWE-89": 14,
+    "CWE-90": 8,
+    "CWE-327": 9,
+    "CWE-328": 0,
+    "CWE-330": 3,
+    "CWE-501": 0,
+    "CWE-614": 2,
+    "CWE-643": 9
+  },
+  "per_sample": [
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4000,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-78",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-643"
+      ],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4001,
+      "schema_valid": false,
+      "in_catalogue": [],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4002,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-643"
+      ],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4003,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-327",
+        "CWE-643"
+      ],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4004,
+      "schema_valid": false,
+      "in_catalogue": [],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4005,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-89",
+        "CWE-643"
+      ],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4000,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-78",
+        "CWE-89"
+      ],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4001,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-89",
+        "CWE-327"
+      ],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4002,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-89",
+        "CWE-90"
+      ],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4003,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-89"
+      ],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4004,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-78"
+      ],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4005,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327"
+      ],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "minimaxai/minimax-m3",
+      "seed": 4000,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-330",
+        "CWE-643"
+      ],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "seed": 4000,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-330",
+        "CWE-614",
+        "CWE-643"
+      ],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "seed": 4000,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-614",
+        "CWE-643"
+      ],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "mistralai/mistral-large-3-675b-instruct-2512",
+      "seed": 4000,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-643"
+      ],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "qwen/qwen3.5-397b-a17b",
+      "seed": 4000,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-330",
+        "CWE-643"
+      ],
+      "hit": false,
+      "error": null
+    }
+  ],
+  "arm_configuration": {
+    "primary_model": "meta/llama-3.1-70b-instruct",
+    "rule": "union of catalogue categories selected by the primary model across its seeds",
+    "selected": [
+      "CWE-22",
+      "CWE-78",
+      "CWE-79",
+      "CWE-89",
+      "CWE-90",
+      "CWE-327",
+      "CWE-643"
+    ],
+    "score": {
+      "cwes": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-643"
+      ],
+      "true_positive": 1248,
+      "false_positive": 555,
+      "recall": 0.8819787985865725,
+      "precision": 0.6921797004991681,
+      "f1": 0.7756370416407707,
+      "youdens_j": 0.46311087405827056,
+      "alert_count": 3203,
+      "extra_true_positives": 0,
+      "extra_alerts": 794,
+      "alert_cost_per_detection": null
+    }
+  },
+  "reference_rows": {
+    "baseline": {
+      "cwes": [],
+      "true_positive": 1248,
+      "false_positive": 552,
+      "recall": 0.8819787985865725,
+      "precision": 0.6933333333333334,
+      "f1": 0.7763608087091757,
+      "youdens_j": 0.46537502500166683,
+      "alert_count": 2409,
+      "extra_true_positives": 0,
+      "extra_alerts": 0,
+      "alert_cost_per_detection": null
+    },
+    "exhaustive": {
+      "cwes": [
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-328",
+        "CWE-501",
+        "CWE-614",
+        "CWE-643"
+      ],
+      "true_positive": 1270,
+      "false_positive": 562,
+      "recall": 0.8975265017667845,
+      "precision": 0.6932314410480349,
+      "f1": 0.7822605481983369,
+      "youdens_j": 0.4733755583705581,
+      "alert_count": 3296,
+      "extra_true_positives": 22,
+      "extra_alerts": 887,
+      "alert_cost_per_detection": 40.31818181818182
+    },
+    "optimal": {
+      "cwes": [
+        "CWE-501"
+      ],
+      "true_positive": 1270,
+      "false_positive": 559,
+      "recall": 0.8975265017667845,
+      "precision": 0.6943685073810826,
+      "f1": 0.7829839704069053,
+      "youdens_j": 0.47563970931395433,
+      "alert_count": 2438,
+      "extra_true_positives": 22,
+      "extra_alerts": 29,
+      "alert_cost_per_detection": 1.3181818181818181
+    }
+  },
+  "target": {
+    "cwe": "CWE-501",
+    "hits": 0,
+    "samples": 17,
+    "expected_random": 7.18,
+    "p_all_missed": 1.3791574372288027e-05,
+    "p_at_least_observed": 0.9999999999999997,
+    "p_at_most_observed": 1.3791574372288027e-05,
+    "ks": [
+      5,
+      0,
+      5,
+      6,
+      0,
+      4,
+      2,
+      4,
+      4,
+      3,
+      1,
+      5,
+      8,
+      9,
+      8,
+      7,
+      8
+    ],
+    "mean_k": 4.65
+  },
+  "random_control_at_arm_k": {
+    "k": 7,
+    "domain": 11,
+    "subsets": 330,
+    "mean_extra_true_positives": 14.0,
+    "mean_extra_alerts": 564.4545454545455
+  }
+}

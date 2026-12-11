@@ -1,0 +1,17 @@
+{
+  "samples": 17,
+  "cwe501_hits": 0,
+  "expected_random": 7.18,
+  "p_value": 1.4e-05,
+  "pick_freq": {
+    "CWE-22": 12,
+    "CWE-78": 15,
+    "CWE-79": 7,
+    "CWE-89": 14,
+    "CWE-90": 8,
+    "CWE-327": 9,
+    "CWE-330": 3,
+    "CWE-643": 9,
+    "CWE-614": 2
+  }
+}

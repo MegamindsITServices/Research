@@ -1,0 +1,48 @@
+{
+  "application": {
+    "name": "Demo Shop",
+    "domain": "ecommerce",
+    "base_url": "http://localhost:8080"
+  },
+  "threats": [
+    {
+      "id": "T001",
+      "title": "SQL injection in product search",
+      "stride": ["Tampering", "Information Disclosure"],
+      "asset": "Product search API",
+      "entry_point": "GET /search?q=",
+      "description": "User-controlled search text reaches a SQL query.",
+      "cwe": ["CWE-89"],
+      "scanner_hints": {
+        "semgrep": ["python.sqlalchemy.text", "java.jdbc.statement"],
+        "zap": ["sql_injection"]
+      }
+    },
+    {
+      "id": "T002",
+      "title": "Reflected script injection in profile name",
+      "stride": ["Tampering", "Elevation of Privilege"],
+      "asset": "Profile page",
+      "entry_point": "POST /profile/display-name",
+      "description": "A display name is rendered back into HTML without output encoding.",
+      "cwe": ["CWE-79"],
+      "scanner_hints": {
+        "semgrep": ["javascript.react.dangerouslysetinnerhtml"],
+        "zap": ["xss_reflected"]
+      }
+    },
+    {
+      "id": "T003",
+      "title": "Hard-coded payment gateway token",
+      "stride": ["Information Disclosure"],
+      "asset": "Payment integration",
+      "entry_point": "Repository source code",
+      "description": "A payment API token may be committed in application configuration.",
+      "cwe": ["CWE-798"],
+      "scanner_hints": {
+        "semgrep": ["generic.hardcoded.secret"],
+        "zap": []
+      }
+    }
+  ]
+}

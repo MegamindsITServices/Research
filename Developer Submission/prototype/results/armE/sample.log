@@ -1,0 +1,19 @@
+meta/llama-3.1-70b-instruct                    seed=4000   40.9s ok   11 cwes, schema_valid=False
+meta/llama-3.1-70b-instruct                    seed=4001  111.6s ok   11 cwes, schema_valid=False
+meta/llama-3.1-70b-instruct                    seed=4002  161.8s ok   10 cwes, schema_valid=False
+meta/llama-3.1-70b-instruct                    seed=4003  116.5s ok   10 cwes, schema_valid=False
+meta/llama-3.1-70b-instruct                    seed=4004   51.3s ok   GenerationError: response contained no threats list
+meta/llama-3.1-70b-instruct                    seed=4005   31.4s FAIL JSONDecodeError: Expecting value: line 8 column 15 (char 243)
+meta/llama-3.1-8b-instruct                     seed=4000   12.0s ok   8 cwes, schema_valid=False
+meta/llama-3.1-8b-instruct                     seed=4001   22.5s ok   12 cwes, schema_valid=False
+meta/llama-3.1-8b-instruct                     seed=4002   12.2s ok   10 cwes, schema_valid=False
+meta/llama-3.1-8b-instruct                     seed=4003   12.5s ok   9 cwes, schema_valid=False
+meta/llama-3.1-8b-instruct                     seed=4004   15.3s ok   8 cwes, schema_valid=False
+meta/llama-3.1-8b-instruct                     seed=4005    9.9s ok   9 cwes, schema_valid=False
+nvidia/nemotron-3-ultra-550b-a55b              seed=4000   31.5s ok   11 cwes, schema_valid=False
+qwen/qwen3.5-397b-a17b                         seed=4000   55.5s ok   11 cwes, schema_valid=False
+minimaxai/minimax-m3                           seed=4000    0.4s FAIL GenerationError: NVIDIA request failed with HTTP 400: {"status":400,"title":"Bad Request","detail":"Function id '87ea0ddc-cff1-4bca-bf8b-3bd98a35ddd0': DEGRADED function cannot be invoked"}
+openai/gpt-oss-120b                            seed=4000   11.7s ok   11 cwes, schema_valid=False
+mistralai/mistral-large-3-675b-instruct-2512   seed=4000   10.6s ok   18 cwes, schema_valid=False
+
+Recorded 17 samples in results\armE\samples.json

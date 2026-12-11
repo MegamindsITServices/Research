@@ -1,0 +1,4 @@
+CWE-501: 7 hits in 17 samples, 12.09 expected under random at the models' own rule counts
+  P(chance >= 7) = 0.999995   P(chance <= 7) = 0.000170   P(chance misses every sample) = 0.000000
+  mean categories selected per sample: 7.82 of 11
+Arm e: 11 categories -> +22 TP for +887 alerts, 40.3 alerts per detection

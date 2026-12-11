@@ -1,0 +1,8 @@
+{
+  "name": "OWASP Benchmark for Java v1.2",
+  "repository": "https://github.com/OWASP-Benchmark/BenchmarkJava.git",
+  "commit": "0352dbb5a4f1e9c29edb2d648bd869bd9f431dcd",
+  "ground_truth": "expectedresults-1.2.csv",
+  "test_case_count": 2740,
+  "license": "GPL-2.0"
+}

@@ -1,0 +1,25 @@
+{
+  "arm": "E",
+  "description": "Menu control. Arm C1 spec plus the bare list of the catalogue categories in numeric CWE order, with no coverage numbers.",
+  "frozen_before_any_run": true,
+  "prompt_sha256": {
+    "application_spec_c1": "7c571c74f71311de99e6732907e67c56adb8ebb2712d8beb2d568646e2fcd307",
+    "application_spec_e": "7a25bb3f0cab91067ad46701607ae7b23341627820730ba43ad7d874ec7471ea",
+    "application_spec_c2": "71b3e1fe282549d9d1a48fefc951fbb0a63210811f42c3740bf82a6192ba5618",
+    "system_prompt": "f148a5e6f1178118f81776a3cbdfc87a99b0dd7f3e3e3528d08914f4cb310ca7",
+    "schema": "b6e0bda1328c6466e37b3551b52a661fe42ac96ee90563aea5213171b26bc9a7",
+    "catalog": "f8825335ccaa3f76b0131e58d3467205e2807350b0138b3f2b030008c7d78e6a",
+    "cwe_equivalence": "545fc6183ea813e1b283ee794d505442b0f7fa0b365f958fe9da0dcda9e83e34"
+  },
+  "derivation": "python tools/build_menu_prompt.py --check",
+  "ladder": "C1 names no categories. E names them with no numbers. C2 names them with the scanner's per-CWE coverage beside them. Each step adds exactly one thing, so E differs from C2 only in the numbers and from C1 only in the list.",
+  "identical_to_c2": "Every hash above except application_spec_e matches results/armC2/prompt-freeze.json byte for byte, so the system prompt, schema, catalogue and equivalence map are provably unchanged across the arms. The roster, seeds and temperatures are unchanged in configs/experiment.toml.",
+  "integrity": [
+    "All eleven catalogue categories present, once each, in numeric CWE order.",
+    "No digits anywhere except inside the CWE identifiers. This is the whole treatment difference from C2.",
+    "No counts, no percentages, nothing quantitative. No category highlighted or annotated.",
+    "No wording naming a selection strategy or a target count.",
+    "The C1 spec is a byte-exact prefix: the diff is a pure append.",
+    "Frozen and committed before a single sample was drawn. tests/test_selection.py fails if any of the above breaks."
+  ]
+}

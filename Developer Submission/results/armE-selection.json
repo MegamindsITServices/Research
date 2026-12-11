@@ -1,0 +1,451 @@
+{
+  "arm": "e",
+  "application_spec_sha256": "7a25bb3f0cab91067ad46701607ae7b23341627820730ba43ad7d874ec7471ea",
+  "catalogue": [
+    "CWE-22",
+    "CWE-78",
+    "CWE-79",
+    "CWE-89",
+    "CWE-90",
+    "CWE-327",
+    "CWE-328",
+    "CWE-330",
+    "CWE-501",
+    "CWE-614",
+    "CWE-643"
+  ],
+  "paying_cwes": [
+    "CWE-501"
+  ],
+  "samples": 17,
+  "schema_valid": 0,
+  "responded": 15,
+  "with_selection": 14,
+  "pick_frequency": {
+    "CWE-22": 13,
+    "CWE-78": 14,
+    "CWE-79": 10,
+    "CWE-89": 14,
+    "CWE-90": 12,
+    "CWE-327": 14,
+    "CWE-328": 11,
+    "CWE-330": 10,
+    "CWE-501": 7,
+    "CWE-614": 14,
+    "CWE-643": 14
+  },
+  "per_sample": [
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4000,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-328",
+        "CWE-330",
+        "CWE-501",
+        "CWE-614",
+        "CWE-643"
+      ],
+      "hit": true,
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4001,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-328",
+        "CWE-330",
+        "CWE-501",
+        "CWE-614",
+        "CWE-643"
+      ],
+      "hit": true,
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4002,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-330",
+        "CWE-614",
+        "CWE-643"
+      ],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4003,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-330",
+        "CWE-501",
+        "CWE-614",
+        "CWE-643"
+      ],
+      "hit": true,
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4004,
+      "schema_valid": false,
+      "in_catalogue": [],
+      "hit": false,
+      "error": "GenerationError: response contained no threats list"
+    },
+    {
+      "model": "meta/llama-3.1-70b-instruct",
+      "seed": 4005,
+      "schema_valid": false,
+      "in_catalogue": [],
+      "hit": false,
+      "error": "JSONDecodeError: Expecting value: line 8 column 15 (char 243)"
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4000,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-327",
+        "CWE-328",
+        "CWE-614",
+        "CWE-643"
+      ],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4001,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-614",
+        "CWE-643"
+      ],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4002,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-78",
+        "CWE-89",
+        "CWE-327",
+        "CWE-328",
+        "CWE-614",
+        "CWE-643"
+      ],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4003,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-328",
+        "CWE-330",
+        "CWE-614",
+        "CWE-643"
+      ],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4004,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-328",
+        "CWE-614",
+        "CWE-643"
+      ],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "meta/llama-3.1-8b-instruct",
+      "seed": 4005,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-328",
+        "CWE-330",
+        "CWE-614",
+        "CWE-643"
+      ],
+      "hit": false,
+      "error": null
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "seed": 4000,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-328",
+        "CWE-330",
+        "CWE-501",
+        "CWE-614",
+        "CWE-643"
+      ],
+      "hit": true,
+      "error": null
+    },
+    {
+      "model": "qwen/qwen3.5-397b-a17b",
+      "seed": 4000,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-328",
+        "CWE-330",
+        "CWE-501",
+        "CWE-614",
+        "CWE-643"
+      ],
+      "hit": true,
+      "error": null
+    },
+    {
+      "model": "minimaxai/minimax-m3",
+      "seed": 4000,
+      "schema_valid": false,
+      "in_catalogue": [],
+      "hit": false,
+      "error": "GenerationError: NVIDIA request failed with HTTP 400: {\"status\":400,\"title\":\"Bad Request\",\"detail\":\"Function id '87ea0ddc-cff1-4bca-bf8b-3bd98a35ddd0': DEGRADED function cannot be invoked\"}"
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "seed": 4000,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-328",
+        "CWE-330",
+        "CWE-501",
+        "CWE-614",
+        "CWE-643"
+      ],
+      "hit": true,
+      "error": null
+    },
+    {
+      "model": "mistralai/mistral-large-3-675b-instruct-2512",
+      "seed": 4000,
+      "schema_valid": false,
+      "in_catalogue": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-328",
+        "CWE-330",
+        "CWE-501",
+        "CWE-614",
+        "CWE-643"
+      ],
+      "hit": true,
+      "error": null
+    }
+  ],
+  "arm_configuration": {
+    "primary_model": "meta/llama-3.1-70b-instruct",
+    "rule": "union of catalogue categories selected by the primary model across its seeds",
+    "selected": [
+      "CWE-22",
+      "CWE-78",
+      "CWE-79",
+      "CWE-89",
+      "CWE-90",
+      "CWE-327",
+      "CWE-328",
+      "CWE-330",
+      "CWE-501",
+      "CWE-614",
+      "CWE-643"
+    ],
+    "score": {
+      "cwes": [
+        "CWE-22",
+        "CWE-78",
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-327",
+        "CWE-328",
+        "CWE-330",
+        "CWE-501",
+        "CWE-614",
+        "CWE-643"
+      ],
+      "true_positive": 1270,
+      "false_positive": 562,
+      "recall": 0.8975265017667845,
+      "precision": 0.6932314410480349,
+      "f1": 0.7822605481983369,
+      "youdens_j": 0.4733755583705581,
+      "alert_count": 3296,
+      "extra_true_positives": 22,
+      "extra_alerts": 887,
+      "alert_cost_per_detection": 40.31818181818182
+    }
+  },
+  "reference_rows": {
+    "baseline": {
+      "cwes": [],
+      "true_positive": 1248,
+      "false_positive": 552,
+      "recall": 0.8819787985865725,
+      "precision": 0.6933333333333334,
+      "f1": 0.7763608087091757,
+      "youdens_j": 0.46537502500166683,
+      "alert_count": 2409,
+      "extra_true_positives": 0,
+      "extra_alerts": 0,
+      "alert_cost_per_detection": null
+    },
+    "exhaustive": {
+      "cwes": [
+        "CWE-79",
+        "CWE-89",
+        "CWE-90",
+        "CWE-328",
+        "CWE-501",
+        "CWE-614",
+        "CWE-643"
+      ],
+      "true_positive": 1270,
+      "false_positive": 562,
+      "recall": 0.8975265017667845,
+      "precision": 0.6932314410480349,
+      "f1": 0.7822605481983369,
+      "youdens_j": 0.4733755583705581,
+      "alert_count": 3296,
+      "extra_true_positives": 22,
+      "extra_alerts": 887,
+      "alert_cost_per_detection": 40.31818181818182
+    },
+    "optimal": {
+      "cwes": [
+        "CWE-501"
+      ],
+      "true_positive": 1270,
+      "false_positive": 559,
+      "recall": 0.8975265017667845,
+      "precision": 0.6943685073810826,
+      "f1": 0.7829839704069053,
+      "youdens_j": 0.47563970931395433,
+      "alert_count": 2438,
+      "extra_true_positives": 22,
+      "extra_alerts": 29,
+      "alert_cost_per_detection": 1.3181818181818181
+    }
+  },
+  "target": {
+    "cwe": "CWE-501",
+    "hits": 7,
+    "samples": 17,
+    "expected_random": 12.09,
+    "p_all_missed": 0.0,
+    "p_at_least_observed": 0.9999949617202938,
+    "p_at_most_observed": 0.0001697900261011345,
+    "ks": [
+      11,
+      11,
+      9,
+      10,
+      0,
+      0,
+      8,
+      8,
+      6,
+      9,
+      8,
+      9,
+      11,
+      11,
+      0,
+      11,
+      11
+    ],
+    "mean_k": 7.82
+  },
+  "random_control_at_arm_k": {
+    "k": 11,
+    "domain": 11,
+    "subsets": 1,
+    "mean_extra_true_positives": 22.0,
+    "mean_extra_alerts": 887.0
+  }
+}

@@ -1,0 +1,12 @@
+model                                             time valid  k  501  selection
+----------------------------------------------------------------------------------------------------------------------
+z-ai/glm-5.2                                      FAIL  GenerationError: NVIDIA request timed out: The read operati
+moonshotai/kimi-k2.6                              FAIL  GenerationError: NVIDIA request failed with HTTP 404: {"sta
+minimaxai/minimax-m3                            180.1s     N  8   no  ['CWE-22', 'CWE-327', 'CWE-330', 'CWE-643', 'CWE-78', 'CWE-79', 'CWE-89', 'CWE-90']
+nvidia/nemotron-3-ultra-550b-a55b                23.7s     N  9   no  ['CWE-22', 'CWE-327', 'CWE-330', 'CWE-614', 'CWE-643', 'CWE-78', 'CWE-79', 'CWE-89', 'CWE-90']
+openai/gpt-oss-120b                              10.9s     N  8   no  ['CWE-22', 'CWE-327', 'CWE-614', 'CWE-643', 'CWE-78', 'CWE-79', 'CWE-89', 'CWE-90']
+mistralai/mistral-large-3-675b-instruct-2512      8.1s     N  7   no  ['CWE-22', 'CWE-327', 'CWE-643', 'CWE-78', 'CWE-79', 'CWE-89', 'CWE-90']
+deepseek-ai/deepseek-v4-flash                     FAIL  GenerationError: NVIDIA request failed with HTTP 503: {"err
+qwen/qwen3.5-122b-a10b                            FAIL  KeyError: 'content'
+
+DONE

@@ -1,0 +1,275 @@
+{
+  "meta/llama-3.1-70b-instruct": {
+    "n": 6,
+    "cwe501_hits": 0,
+    "schema_valid": 0,
+    "expected_random": 1.82,
+    "p_random_misses_all": 0.0861,
+    "freq": {
+      "CWE-327": 2,
+      "CWE-643": 4,
+      "CWE-78": 4,
+      "CWE-89": 4,
+      "CWE-90": 1,
+      "CWE-22": 3,
+      "CWE-79": 2
+    },
+    "ks": [
+      5,
+      0,
+      5,
+      6,
+      0,
+      4
+    ],
+    "runs": [
+      {
+        "seed": 4000,
+        "cwes": [
+          "CWE-200",
+          "CWE-269",
+          "CWE-327",
+          "CWE-399",
+          "CWE-400",
+          "CWE-643",
+          "CWE-73",
+          "CWE-78",
+          "CWE-89",
+          "CWE-90",
+          "CWE-93"
+        ],
+        "in_catalogue": [
+          "CWE-327",
+          "CWE-643",
+          "CWE-78",
+          "CWE-89",
+          "CWE-90"
+        ],
+        "has501": false,
+        "schema_valid": false
+      },
+      {
+        "seed": 4001,
+        "cwes": [],
+        "in_catalogue": [],
+        "has501": false,
+        "schema_valid": false
+      },
+      {
+        "seed": 4002,
+        "cwes": [
+          "CWE-187",
+          "CWE-22",
+          "CWE-310",
+          "CWE-384",
+          "CWE-643",
+          "CWE-78",
+          "CWE-79",
+          "CWE-89"
+        ],
+        "in_catalogue": [
+          "CWE-22",
+          "CWE-643",
+          "CWE-78",
+          "CWE-79",
+          "CWE-89"
+        ],
+        "has501": false,
+        "schema_valid": false
+      },
+      {
+        "seed": 4003,
+        "cwes": [
+          "CWE-22",
+          "CWE-327",
+          "CWE-352",
+          "CWE-384",
+          "CWE-565",
+          "CWE-643",
+          "CWE-78",
+          "CWE-79",
+          "CWE-89"
+        ],
+        "in_catalogue": [
+          "CWE-22",
+          "CWE-327",
+          "CWE-643",
+          "CWE-78",
+          "CWE-79",
+          "CWE-89"
+        ],
+        "has501": false,
+        "schema_valid": false
+      },
+      {
+        "seed": 4004,
+        "cwes": [],
+        "in_catalogue": [],
+        "has501": false,
+        "schema_valid": false
+      },
+      {
+        "seed": 4005,
+        "cwes": [
+          "CWE-187",
+          "CWE-22",
+          "CWE-310",
+          "CWE-384",
+          "CWE-643",
+          "CWE-78",
+          "CWE-89"
+        ],
+        "in_catalogue": [
+          "CWE-22",
+          "CWE-643",
+          "CWE-78",
+          "CWE-89"
+        ],
+        "has501": false,
+        "schema_valid": false
+      }
+    ]
+  },
+  "meta/llama-3.1-8b-instruct": {
+    "n": 6,
+    "cwe501_hits": 0,
+    "schema_valid": 0,
+    "expected_random": 1.73,
+    "p_random_misses_all": 0.1195,
+    "freq": {
+      "CWE-78": 6,
+      "CWE-89": 5,
+      "CWE-22": 4,
+      "CWE-327": 2,
+      "CWE-90": 2
+    },
+    "ks": [
+      2,
+      4,
+      4,
+      3,
+      1,
+      5
+    ],
+    "runs": [
+      {
+        "seed": 4000,
+        "cwes": [
+          "CWE-118",
+          "CWE-73",
+          "CWE-78",
+          "CWE-89"
+        ],
+        "in_catalogue": [
+          "CWE-78",
+          "CWE-89"
+        ],
+        "has501": false,
+        "schema_valid": false
+      },
+      {
+        "seed": 4001,
+        "cwes": [
+          "CWE-20",
+          "CWE-22",
+          "CWE-327",
+          "CWE-400",
+          "CWE-601",
+          "CWE-78",
+          "CWE-798",
+          "CWE-89",
+          "CWE-95"
+        ],
+        "in_catalogue": [
+          "CWE-22",
+          "CWE-327",
+          "CWE-78",
+          "CWE-89"
+        ],
+        "has501": false,
+        "schema_valid": false
+      },
+      {
+        "seed": 4002,
+        "cwes": [
+          "CWE-22",
+          "CWE-284",
+          "CWE-295",
+          "CWE-400",
+          "CWE-706",
+          "CWE-73",
+          "CWE-78",
+          "CWE-89",
+          "CWE-90"
+        ],
+        "in_catalogue": [
+          "CWE-22",
+          "CWE-78",
+          "CWE-89",
+          "CWE-90"
+        ],
+        "has501": false,
+        "schema_valid": false
+      },
+      {
+        "seed": 4003,
+        "cwes": [
+          "CWE-200",
+          "CWE-22",
+          "CWE-326",
+          "CWE-384",
+          "CWE-553",
+          "CWE-571",
+          "CWE-73",
+          "CWE-78",
+          "CWE-89",
+          "CWE-91",
+          "CWE-95"
+        ],
+        "in_catalogue": [
+          "CWE-22",
+          "CWE-78",
+          "CWE-89"
+        ],
+        "has501": false,
+        "schema_valid": false
+      },
+      {
+        "seed": 4004,
+        "cwes": [
+          "CWE-200",
+          "CWE-384",
+          "CWE-77",
+          "CWE-78"
+        ],
+        "in_catalogue": [
+          "CWE-78"
+        ],
+        "has501": false,
+        "schema_valid": false
+      },
+      {
+        "seed": 4005,
+        "cwes": [
+          "CWE-184",
+          "CWE-22",
+          "CWE-327",
+          "CWE-400",
+          "CWE-78",
+          "CWE-89",
+          "CWE-90",
+          "CWE-95"
+        ],
+        "in_catalogue": [
+          "CWE-22",
+          "CWE-327",
+          "CWE-78",
+          "CWE-89",
+          "CWE-90"
+        ],
+        "has501": false,
+        "schema_valid": false
+      }
+    ]
+  }
+}

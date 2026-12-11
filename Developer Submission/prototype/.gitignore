@@ -1,0 +1,30 @@
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+runs/
+
+# The OWASP checkout stays out of Git. It is GPL-2.0, it is large, and it is pinned
+# by commit in configs/experiment.toml, so `spec2scanner dataset fetch` reproduces it
+# byte for byte. That includes the ground-truth CSV.
+data/raw/
+
+# results/armB/full-catalogue.json used to be ignored here as "large and regenerable".
+# It is neither, in the way that matters. Every published number in this project is
+# reconstructed from that one scan, and regenerating it needs Docker, the pinned
+# Semgrep image and about four hours. Ignoring it meant a fresh clone could not
+# reproduce a single figure. It is 3.5 MB, it compresses to about 180 KB in the pack,
+# and it is the primary experimental artifact. It is tracked on purpose. Do not
+# re-ignore it.
+
+# Build metadata from `pip install -e .`
+*.egg-info/
+
+# Coverage database. It is a SQLite file full of absolute paths.
+.coverage
+htmlcov/
+
+# Type and lint caches. Both bake absolute paths into their JSON.
+.mypy_cache/
+.ruff_cache/
